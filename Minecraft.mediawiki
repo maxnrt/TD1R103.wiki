@@ -8,9 +8,12 @@ Dans Minecraft, le joueur explore un monde [https://en.wikipedia.org/wiki/Proced
 Minecraft a deux mode de jeux principales. Survie et Créatif<ref>[https://minecraft.fandom.com/wiki/Game_mode "Game mode" on fan Minecraft Wiki]</ref>.
 En Survie, le joueur a une [https://en.wikipedia.org/wiki/Health_(game_terminology) barre de vie], une barre de nourriture, et un inventaire limité<ref>[https://minecraft.fandom.com/wiki/Survival "Survival" on fan Minecraft Wiki]</ref>.
 
-En survie le joueur doit récolter des ressources afin de bâtir des maisons et de se fabriquer des outils dans le but de se protéger des mobs et de miner des matériaux plus importants. Si le joueur ne se fabrique pas des outils assez conséquents il ne pourra pas miner tout les types de blocs et donc il pourrait se retrouver bloquer. Le but de la survie et de se rendre dans le monde qui s'appelle l'end et de vaincre le dragon qui s'y trouve.
+En survie le joueur doit récolter des ressources afin de bâtir des maisons et de se fabriquer des outils dans le but de se protéger des mobs et de miner des matériaux plus importants. Si le joueur ne se fabrique pas des outils assez conséquents il ne pourra pas miner tout les types de blocs et donc il pourrait se retrouver bloquer. Le but de la survie et de se rendre dans le monde qui s'appelle l'end et de vaincre le dragon qui s'y trouve. En survie le joueur peut aussi choisir au debut la difficulté de sa survie, cela va influencer la difficulté des mobs et leurs taux d’apparitions ainsi que le taux d’apparition de différents minerais. Si le joueur meurt il perdra son inventaire mais pourra le récupérer la ou il est mort, le joueur va réapparaître la ou il as poser son lit (il faut dormir une fois au moins dedans pour que le point soit considérer comme son point de réapparition.
 
 Dans le mode créatif le joueur n'a  ni barre de vie ni barre de nourritures, il possède tout le stuff qu'il veut  et il peut voler afin de se déplacer plus rapidement. Le joueur en créatif ne peut pas se prendre de dégâts et il peut construire et détruire des blocs instantanément.
+
+Il existe aussi le mode hardcore qui est le mode survie mais le joueur ne possède qu'une vie si il meurt il doit recommencer la survie a 0.
+
 
 
 ==Notes==
