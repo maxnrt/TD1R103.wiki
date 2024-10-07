@@ -14,7 +14,7 @@ Dans le mode créatif le joueur n'a  ni barre de vie ni barre de nourritures, il
 
 Il existe aussi le mode hardcore qui est le mode survie mais le joueur ne possède qu'une vie si il meurt il doit recommencer la survie a 0.
 
-Sur Minecraft on peut retrouver différents types de mobs et animaux. Les mobs ou bien créatures on différents niveaux de difficultés  on retrouve les zombies, araignées et squelettes qui sont les mobs les plus facile a vaincre, chaque mob donne des ressources différentes avec un zombie on aura de la viande pétrifiée etc. Ensuite on commence a trouver des mobs plus difficiles a battre comme le blaze, ghast et magma cube, ces mobs se trouvent dans le monde du nether. Pour finir on retrouve plusieurs boss comme l'ender dragon ou bien le wither.
+Sur Minecraft on peut retrouver différents types de mobs et animaux. Les mobs ou bien créatures on différents niveaux de difficultés  on retrouve les zombies, araignées et squelettes qui sont les mobs les plus facile a vaincre, chaque mob donne des ressources différentes avec un zombie on aura de la viande pétrifiée etc. Ensuite on commence a trouver des mobs plus difficiles a battre comme le blaze, ghast et magma cube, ces mobs se trouvent dans le monde du nether. Pour finir on retrouve plusieurs boss comme l'ender dragon ou bien le wither. Les animaux sur Minecraft permettent de se nourrir en mode survie afin de ne pas mourir et chaque animal donne des ressources spécifiques.
 
 ==Notes==
 <references />
