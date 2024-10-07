@@ -7,7 +7,7 @@ Après la sortie du jeu, Markus a donné à [https://en.wikipedia.org/wiki/Jens_
 Dans Minecraft, le joueur explore un monde [https://en.wikipedia.org/wiki/Procedural_generation procéduralement généré] [https://en.wikipedia.org/wiki/Three-dimensional_space trois dimensionnel]. Ce monde est composé de [https://en.wikipedia.org/wiki/Voxel voxels] et est quasiment infinie<ref>[https://scaleofuniverse.com/en/universe/minecraft-world A Minecraft World is 64,000 kilomètres]</ref>.
 
 Minecraft a deux mode de jeux principales. Survie et Créatif<ref>[https://minecraft.fandom.com/wiki/Game_mode "Game mode" on fan Minecraft Wiki]</ref>.
-En Survie, le joueur a une barre de vie 
+En Survie, le joueur a une [https://en.wikipedia.org/wiki/Health_(game_terminology) barre de vie], une barre de nourriture, et un inventaire limité<ref>[https://minecraft.fandom.com/wiki/Survival "Survival" on fan Minecraft Wiki]</ref>.
 
 
 
