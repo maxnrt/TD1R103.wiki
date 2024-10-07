@@ -1,6 +1,6 @@
 '''Minecraft'''
 ----
-Minecraft est un [https://en.wikipedia.org/wiki/Video_game jeux vidéo] [https://en.wikipedia.org/wiki/Sandbox_game bac à sable] écrit en [[Java]] sortie en 2011<ref>[https://en.wikipedia.org/wiki/Minecraft Page Wikipedia de Minecraft]</ref>.
+Minecraft est un [https://en.wikipedia.org/wiki/Video_game jeux vidéo] [https://en.wikipedia.org/wiki/Sandbox_game bac à sable] écrit en [https://en.wikipedia.org/wiki/Java_(programming_language) Java] sortie en 2011<ref>[https://en.wikipedia.org/wiki/Minecraft Page Wikipedia de Minecraft]</ref>.
 
 
 ==Notes==
