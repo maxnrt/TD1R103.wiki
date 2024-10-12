@@ -9,7 +9,10 @@ En 2015, Notch vend ''Minecraft'' à [https://en.wikipedia.org/wiki/Microsoft Mi
 ==Gameplay==
 Dans ''Minecraft'', le joueur explore un monde [https://en.wikipedia.org/wiki/Procedural_generation procéduralement généré] [https://en.wikipedia.org/wiki/Three-dimensional_space trois dimensionnel]. Ce monde est composé de [https://en.wikipedia.org/wiki/Voxel voxels] et est quasiment infinie<ref>[https://scaleofuniverse.com/en/universe/minecraft-world A Minecraft World is 64,000 kilomètres]</ref>.
 
-''Minecraft'' a deux mode de jeux principales. Survie et Créatif<ref>[https://minecraft.fandom.com/wiki/Game_mode "Game mode" on fan Minecraft Wiki]</ref>.
+''Minecraft'' a deux mode de jeux principales. 
+* Survie
+* Créatif
+<ref>[https://minecraft.fandom.com/wiki/Game_mode "Game mode" on fan Minecraft Wiki]</ref>.
 
 ===Survie===
 En '''survie''', le joueur doit [https://minecraft.fandom.com/wiki/Breaking récolter] des [https://minecraft.fandom.com/wiki/Materials ressources] afin de bâtir des maisons et de se [https://minecraft.fandom.com/wiki/Crafting fabriquer] des outils dans le but de se protéger des [https://minecraft.fandom.com/wiki/Mob#Hostile_mobs monstres] et de miner des [https://minecraft.fandom.com/wiki/Ore matériaux] plus importants. Si le joueur ne se fabrique pas des outils assez conséquents, il ne pourra pas miner certains tiers de blocks<ref>[https://minecraft.fandom.com/wiki/Tiers "Tiers" on fan Minecraft Wiki]</ref>. Le but de la survie et de se rendre dans le monde qui s'appelle l'[https://minecraft.fandom.com/wiki/The_End End] et de vaincre le [https://minecraft.fandom.com/wiki/Ender_Dragon Dragon] qui s'y trouve<ref>[https://minecraft.fandom.com/wiki/Tutorials/Complete_main_adventure "Complete Main Adventure" on fan Minecraft Wiki]</ref>. Le joueur peut aussi choisir la difficulté du monde. Cela va influencer la difficulté des mobs et leurs taux d’apparitions<ref>[https://minecraft.fandom.com/wiki/Difficulty "Difficulty" on fan Minecraft Wiki]</ref>. Si le joueur meurt, il perdra son inventaire mais pourra le récupérer à l'endroit où il est mort.<ref>[https://minecraft.fandom.com/wiki/Survival "Survival" on fan Minecraft Wiki]</ref>
